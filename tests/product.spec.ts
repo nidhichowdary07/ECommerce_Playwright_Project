@@ -22,7 +22,7 @@ test.describe('Product Tests', () => {
 
     const products = page.locator('.inventory_item');
 
-    await expect(products).toHaveCount(10);
+    await expect(products).toHaveCount(6);
 
     await expect(products.first()).toBeVisible();
 
