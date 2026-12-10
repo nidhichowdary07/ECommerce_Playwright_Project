@@ -24,6 +24,8 @@ test.describe('Product Tests', () => {
 
     await expect(products).toHaveCount(6);
 
+    await expect(products.first()).toBeVisible();
+
   });
 
 });
